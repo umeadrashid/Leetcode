@@ -11,4 +11,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/umeadrashid/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/umeadrashid/Leetcode/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
