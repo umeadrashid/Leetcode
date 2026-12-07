@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/umeadrashid/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/umeadrashid/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Binary Search
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
 | [2235-add-two-integers](https://github.com/umeadrashid/Leetcode/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/umeadrashid/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## String
@@ -25,4 +27,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/umeadrashid/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
