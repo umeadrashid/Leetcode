@@ -1,10 +1,19 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        set<int, greater<int>> s(nums.begin(), nums.end());
-        if (s.size() < 3) return *s.begin();                 
-        auto it = s.begin();
-        advance(it, 2);
-        return *it;                                          
+        sort(nums.begin(), nums.end(), greater<int>());   
+
+        vector<int> temp;
+        for (int i = 0; i < nums.size(); i++) {         
+            if (i == 0 || nums[i] != nums[i - 1]) {      
+                temp.push_back(nums[i]);
+            }
+        }
+
+        if (temp.size() < 3) {
+            return temp[0];                              
+        }
+        return temp[2];       
+                        
     }
 };
