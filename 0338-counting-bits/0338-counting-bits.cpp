@@ -5,9 +5,7 @@ public:
         for (int i= 0 ; i<=n ; i++){
             int count = 0 , x = i;
             while(x>0){
-                if(x&1==1){
-                    count++;
-                }
+              count+= x&1;
                 x=x>>1;
             }
             ans[i]=count;
