@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/umeadrashid/Leetcode/tree/master/0051-n-queens) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/umeadrashid/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/umeadrashid/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/umeadrashid/Leetcode/tree/master/0204-count-primes) |
@@ -91,4 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/umeadrashid/Leetcode/tree/master/0050-powx-n) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/umeadrashid/Leetcode/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/umeadrashid/Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
