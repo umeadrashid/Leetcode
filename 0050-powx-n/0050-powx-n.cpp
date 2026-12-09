@@ -16,6 +16,6 @@ public:
             base = base * base;
             N = N >> 1;
         }
-        return (double)ans;
+        return (long double)ans;
     }
 };
