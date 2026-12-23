@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/umeadrashid/Leetcode/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/umeadrashid/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/umeadrashid/Leetcode/tree/master/0704-binary-search) |
+| [1470-shuffle-the-array](https://github.com/umeadrashid/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/umeadrashid/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/umeadrashid/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Binary Search
