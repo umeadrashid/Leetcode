@@ -5,11 +5,11 @@ public:
         int maxsub = INT_MIN;
         int curr = 0;
         for (int i = 0; i < n; i++) {
-            curr = curr + nums[i];
+            curr = max(nums[i], curr + nums[i]); //improveee
             maxsub = max(maxsub, curr);
-            if (curr < 0) {
-                curr = 0;
-            }
+            // if (curr < 0) {
+            //     curr = 0;
+            // }
         }
         return maxsub;
     }
